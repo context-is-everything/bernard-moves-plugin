@@ -1,0 +1,26 @@
+{
+  "name": "bernard-moves",
+  "displayName": "Bernard Moves",
+  "version": "1.0.0",
+  "description": "Edit your Bernard website by asking. Change words and pictures, write posts and improve how you are found on Google, then check the draft and publish when you say so.",
+  "author": {
+    "name": "Bernard Moves Ltd",
+    "email": "hello@bernardmoves.com",
+    "url": "https://bernardmoves.com"
+  },
+  "homepage": "https://bernardmoves.com",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://bernardmoves.com/privacy",
+  "keywords": [
+    "website",
+    "website-editor",
+    "seo",
+    "blog",
+    "small-business"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://bernardmoves.com/help",
+  "supportUrl": "https://bernardmoves.com/help",
+  "termsOfServiceUrl": "https://bernardmoves.com/terms",
+  "repository": "https://github.com/context-is-everything/bernard-moves-plugin"
+}
