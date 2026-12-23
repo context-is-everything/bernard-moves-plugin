@@ -1,4 +1,4 @@
-# Bernard Moves
+# Bernard
 
 Edit your [Bernard](https://bernardmoves.com) website by asking Claude.
 
@@ -9,7 +9,7 @@ You need a Bernard account with a website on it.
 In Claude Code:
 
 ```
-/plugin install bernard-moves --marketplace context-is-everything/bernard-moves-plugin
+/plugin install bernard --marketplace context-is-everything/bernard-moves-plugin
 ```
 
 The first time you use the plugin, Claude asks you to sign in to Bernard and press **Allow**. That screen lists three permissions: read your sites, edit them in a private draft, and publish.

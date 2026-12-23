@@ -1,15 +1,15 @@
 {
-  "name": "bernard-moves",
+  "name": "bernard",
   "owner": {
     "name": "Bernard Moves Ltd",
     "email": "hello@bernardmoves.com"
   },
   "metadata": {
-    "description": "The Bernard Moves plugin for Claude."
+    "description": "The Bernard plugin for Claude."
   },
   "plugins": [
     {
-      "name": "bernard-moves",
+      "name": "bernard",
       "source": "./",
       "description": "Edit your Bernard website by asking. Change words and pictures, write posts and improve how you are found on Google, then check the draft and publish when you say so."
     }
